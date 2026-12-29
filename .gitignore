@@ -1,0 +1,10 @@
+
+# IntelliJ IDEA files
+.idea/
+
+# Temporary files
+*.iml
+
+# Operating system files
+.DS_Store
+Thumbs.db
